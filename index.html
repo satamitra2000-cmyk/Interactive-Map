@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Map Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Map</h1>
+        <p>Explore points of interest using an interactive map</p>
+    </header>
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search location...">
+        
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="park">Parks</option>
+            <option value="museum">Museums</option>
+            <option value="restaurant">Restaurants</option>
+        </select>
+
+        <button id="geoBtn">📍 My Location</button>
+    </div>
+
+    <div id="map"></div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
